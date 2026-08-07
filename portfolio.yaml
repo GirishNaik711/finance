@@ -1,0 +1,70 @@
+stocks:
+  - ticker: ADANIPORTS
+    exchange: NSE
+  - ticker: ADANIPOWER
+    exchange: NSE
+  - ticker: ARE&M
+    exchange: NSE
+    tag: event
+  - ticker: ASHOKLEY
+    exchange: NSE
+  - ticker: ETERNAL
+    exchange: NSE
+  - ticker: GENUSPOWER
+    exchange: NSE
+  - ticker: GOLDBEES
+    exchange: NSE
+  - ticker: HINDALCO
+    exchange: NSE
+    tag: event
+  - ticker: ITC
+    exchange: NSE
+  - ticker: JIOFIN
+    exchange: NSE
+    tag: event
+  - ticker: JSWINFRA
+    exchange: NSE
+  - ticker: NATIONALUM
+    exchange: NSE
+  - ticker: OIL
+    exchange: NSE
+    tag: event
+  - ticker: ONGC
+    exchange: NSE
+  - ticker: POONAWALLA
+    exchange: NSE
+  - ticker: RAILTEL
+    exchange: NSE
+  - ticker: RELIANCE
+    exchange: NSE
+  - ticker: SBIN
+    exchange: NSE
+    tag: event
+  - ticker: SILVERBEES
+    exchange: NSE
+  - ticker: TATAPOWER
+    exchange: NSE
+  - ticker: TATASTEEL
+    exchange: NSE
+  - ticker: VAML
+    exchange: NSE
+  - ticker: VEDL
+    exchange: NSE
+  - ticker: VEDPOWER
+    exchange: NSE
+  - ticker: VISL
+    exchange: NSE
+  - ticker: VOGL
+    exchange: NSE
+
+mutual_funds:
+  - name: UTI Nifty 50 Index Fund Direct Growth
+    investment_type: SIP
+  - name: Parag Parikh Flexi Cap Fund Direct Growth
+    investment_type: SIP
+  - name: Quant Small Cap Fund Direct Plan Growth
+    investment_type: SIP
+  - name: Aditya Birla Sun Life Liquid Fund Direct Growth
+    investment_type: Lumpsum
+  - name: HDFC Balanced Advantage Fund Direct Growth
+    investment_type: Lumpsum
